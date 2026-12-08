@@ -1,3 +1,12 @@
+@font-face {
+  font-family: "GenEi POPle Black";
+  src: url("../assets/fonts/genei-pople-black.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  unicode-range: U+305F, U+3081, U+308A, U+308B;
+}
+
 :root {
   color-scheme: light;
   --paper: #f1f1eb;
@@ -74,7 +83,9 @@ body {
 }
 
 .intro .title-row h1 {
+  font-family: "GenEi POPle Black", system-ui, sans-serif;
   font-size: var(--title-font-size);
+  font-weight: 900;
   white-space: nowrap;
 }
 
