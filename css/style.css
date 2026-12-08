@@ -91,10 +91,10 @@ h1 {
   display: block;
   flex: 0 0 auto;
   width: clamp(64px, 16vw, 88px);
-  aspect-ratio: 1;
-  object-fit: cover;
-  border-radius: 50%;
-  border: 1px solid var(--line);
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  border: 0;
 }
 
 .title-mark { color: #9bbd36; }
