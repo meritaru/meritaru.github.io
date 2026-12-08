@@ -80,7 +80,7 @@ body {
   display: block;
   flex: 0 0 auto;
   width: auto;
-  height: clamp(120px, 22vw, 150px);
+  height: clamp(84px, 24vw, 184px);
   max-width: none;
   align-self: flex-end;
 }
