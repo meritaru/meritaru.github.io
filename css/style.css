@@ -55,7 +55,10 @@ body {
 
 .header-index, .site-footer { color: var(--muted); }
 
-.intro { padding: clamp(76px, 15vw, 132px) 0 76px; }
+.intro {
+  position: relative;
+  padding: clamp(76px, 15vw, 132px) 0 76px;
+}
 
 .eyebrow { margin: 0 0 22px; color: var(--muted); }
 
@@ -75,7 +78,12 @@ body {
 }
 
 .intro .title-row .channel-avatar {
-  grid-area: avatar;
+  position: absolute;
+  top: calc(clamp(76px, 15vw, 132px) - 8px);
+  right: 0;
+  width: auto;
+  height: clamp(112px, 28vw, 150px);
+  max-width: 34%;
   justify-self: end;
 }
 
@@ -182,6 +190,10 @@ h1 {
   .site-header { min-height: 64px; }
   .header-index { font-size: 9px; }
   .intro { padding: 82px 0 64px; }
+  .intro .title-row .channel-avatar {
+    top: 74px;
+    height: clamp(112px, 30vw, 142px);
+  }
   .link-card { grid-template-columns: 34px 1fr 24px; gap: 12px; }
   .site-footer { font-size: 9px; }
 }
