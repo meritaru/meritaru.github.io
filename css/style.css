@@ -63,30 +63,26 @@ body {
 .eyebrow { margin: 0 0 22px; color: var(--muted); }
 
 .intro .title-row {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(64px, 16vw, 88px);
-  grid-template-areas: "heading avatar";
-  align-items: center;
-  column-gap: clamp(12px, 4vw, 24px);
+  display: flex;
+  align-items: flex-end;
+  gap: clamp(8px, 2vw, 16px);
   width: 100%;
 }
 
 .intro .title-row h1 {
-  grid-area: heading;
+  flex: 0 1 auto;
   min-width: 0;
   white-space: nowrap;
 }
 
 .intro .title-row .channel-avatar {
-  position: absolute;
-  top: -8px;
-  right: clamp(76px, 14vw, 116px);
+  position: static;
+  flex: 0 1 auto;
   width: auto;
-  height: clamp(190px, 29vw, 240px);
-  max-width: none;
-  justify-self: end;
+  height: clamp(150px, 36vw, 210px);
+  max-width: 42%;
+  align-self: flex-end;
 }
-
 h1 {
   margin: 0;
   font-size: clamp(42px, 12vw, 92px);
@@ -190,11 +186,7 @@ h1 {
   .site-header { min-height: 64px; }
   .header-index { font-size: 9px; }
   .intro { padding: 82px 0 64px; }
-  .intro .title-row .channel-avatar {
-    top: -8px;
-    right: 64px;
-    height: clamp(150px, 34vw, 190px);
-  }
+
   .link-card { grid-template-columns: 34px 1fr 24px; gap: 12px; }
   .site-footer { font-size: 9px; }
 }
