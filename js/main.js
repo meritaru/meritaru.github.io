@@ -6,7 +6,10 @@
   count.textContent = String(links.length).padStart(2, "0");
 
   if (links.length === 0) {
-    list.innerHTML = '<p class="loading-message">リンクはまだ登録されていません。</p>';
+    const message = document.createElement("p");
+    message.className = "loading-message";
+    message.textContent = "リンクはまだ登録されていません。";
+    list.replaceChildren(message);
     return;
   }
 
