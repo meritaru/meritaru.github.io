@@ -1,9 +1,6 @@
 (() => {
   const list = document.querySelector("#link-list");
-  const count = document.querySelector("#link-count");
   const links = Array.isArray(window.SOCIAL_LINKS) ? window.SOCIAL_LINKS : [];
-
-  count.textContent = String(links.length).padStart(2, "0");
 
   if (links.length === 0) {
     const message = document.createElement("p");
