@@ -79,11 +79,11 @@ body {
 
 .intro .title-row .channel-avatar {
   position: absolute;
-  top: calc(clamp(76px, 15vw, 132px) - 8px);
-  right: 0;
+  top: -8px;
+  right: clamp(76px, 14vw, 116px);
   width: auto;
-  height: clamp(112px, 28vw, 150px);
-  max-width: 34%;
+  height: clamp(190px, 29vw, 240px);
+  max-width: none;
   justify-self: end;
 }
 
@@ -191,8 +191,9 @@ h1 {
   .header-index { font-size: 9px; }
   .intro { padding: 82px 0 64px; }
   .intro .title-row .channel-avatar {
-    top: 74px;
-    height: clamp(112px, 30vw, 142px);
+    top: -8px;
+    right: 64px;
+    height: clamp(150px, 34vw, 190px);
   }
   .link-card { grid-template-columns: 34px 1fr 24px; gap: 12px; }
   .site-footer { font-size: 9px; }
