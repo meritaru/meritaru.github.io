@@ -82,8 +82,8 @@ body {
   position: absolute;
   z-index: 0;
   top: auto;
-  right: -24px;
-  bottom: 24px;
+  right: -20px;
+  bottom: 12px;
   display: block;
   width: var(--avatar-size);
   height: var(--avatar-size);
