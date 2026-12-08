@@ -15,9 +15,9 @@ window.SOCIAL_LINKS = [
     url: "https://note.com/meritaru"
   },
   {
-    name: "Google",
-    description: "Googleの共有リンク",
-    url: "https://share.google/hWBHSP0ZD0tOcHCKR"
+    name: "ニコニコ",
+    description: "ユーザーページ",
+    url: "https://nico.ms/user/143370974?ref=sp_other"
   },
   {
     name: "TikTok",
