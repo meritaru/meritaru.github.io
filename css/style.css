@@ -80,7 +80,6 @@ h1 {
   min-height: 44px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
   border-top: 1px solid var(--ink);
   border-bottom: 1px solid var(--line);
 }
@@ -90,7 +89,6 @@ h1 {
   font: inherit;
 }
 
-.section-count { color: var(--muted); }
 
 .link-list { display: grid; }
 
