@@ -60,15 +60,21 @@ body {
 .eyebrow { margin: 0 0 22px; color: var(--muted); }
 
 .title-row {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
-  justify-content: space-between;
-  gap: 24px;
+  gap: clamp(12px, 4vw, 24px);
+  width: 100%;
+}
+
+.title-row h1 {
+  min-width: 0;
+  white-space: nowrap;
 }
 
 h1 {
   margin: 0;
-  font-size: clamp(54px, 12vw, 92px);
+  font-size: clamp(42px, 12vw, 92px);
   font-weight: 800;
   letter-spacing: -.085em;
   line-height: .98;
