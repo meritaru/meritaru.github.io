@@ -102,11 +102,15 @@ body {
   content: "";
   position: absolute;
   inset: 0;
-  box-shadow: inset 0 0 0 2px var(--ink);
+  background:
+    linear-gradient(var(--ink), var(--ink)) top / 100% 2.5% no-repeat,
+    linear-gradient(var(--ink), var(--ink)) bottom / 100% 2.5% no-repeat,
+    linear-gradient(var(--ink), var(--ink)) left / 2.5% 100% no-repeat,
+    linear-gradient(var(--ink), var(--ink)) right / 2.5% 100% no-repeat;
   pointer-events: none;
 }
 
-.intro .title-row .channel-avatar {
+.intro .title-row .channel-avatar-frame {
   position: absolute;
   z-index: 1;
   right: 0;
@@ -114,8 +118,25 @@ body {
   display: block;
   width: var(--avatar-size);
   height: var(--avatar-size);
+}
+
+.intro .title-row .channel-avatar-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(var(--ink), var(--ink)) top / 100% 2.5% no-repeat,
+    linear-gradient(var(--ink), var(--ink)) bottom / 100% 2.5% no-repeat,
+    linear-gradient(var(--ink), var(--ink)) left / 2.5% 100% no-repeat,
+    linear-gradient(var(--ink), var(--ink)) right / 2.5% 100% no-repeat;
+  pointer-events: none;
+}
+
+.intro .title-row .channel-avatar {
+  display: block;
+  width: 100%;
+  height: 100%;
   object-fit: contain;
-  box-shadow: inset 0 0 0 2px var(--ink);
 }
 h1 {
   margin: 0;
