@@ -64,27 +64,28 @@ body {
 
 .intro .title-row {
   --title-font-size: clamp(42px, 12vw, 92px);
-  display: flex;
-  align-items: flex-end;
-  justify-content: flex-start;
-  gap: clamp(10px, 2vw, 16px);
-  width: 100%;
+  --avatar-size: calc(var(--title-font-size) * 2);
+  --title-avatar-gap: clamp(10px, 2vw, 16px);
+  position: relative;
+  display: inline-block;
+  width: max-content;
+  max-width: 100%;
+  padding-right: calc(var(--avatar-size) + var(--title-avatar-gap));
 }
 
 .intro .title-row h1 {
-  flex: 0 0 auto;
   font-size: var(--title-font-size);
   white-space: nowrap;
 }
 
 .intro .title-row .channel-avatar {
-  position: static;
+  position: absolute;
+  right: 0;
+  bottom: 0;
   display: block;
-  flex: 0 0 auto;
-  width: auto;
-  height: calc(var(--title-font-size) * 2);
-  max-width: none;
-  align-self: flex-end;
+  width: var(--avatar-size);
+  height: var(--avatar-size);
+  object-fit: contain;
 }
 h1 {
   margin: 0;
