@@ -65,22 +65,23 @@ body {
 .intro .title-row {
   display: flex;
   align-items: flex-end;
-  gap: clamp(8px, 2vw, 16px);
+  justify-content: flex-start;
+  gap: clamp(10px, 2vw, 16px);
   width: 100%;
 }
 
 .intro .title-row h1 {
-  flex: 0 1 auto;
-  min-width: 0;
+  flex: 0 0 auto;
   white-space: nowrap;
 }
 
 .intro .title-row .channel-avatar {
   position: static;
-  flex: 0 1 auto;
+  display: block;
+  flex: 0 0 auto;
   width: auto;
-  height: clamp(150px, 36vw, 210px);
-  max-width: 42%;
+  height: clamp(120px, 22vw, 150px);
+  max-width: none;
   align-self: flex-end;
 }
 h1 {
