@@ -65,7 +65,7 @@ body {
 .intro .title-row {
   --title-font-size: clamp(42px, 12vw, 92px);
   --avatar-size: calc(var(--title-font-size) * 2);
-  --title-avatar-gap: clamp(16px, 3vw, 22px);
+  --title-avatar-gap: 45px;
   position: relative;
   display: inline-block;
   width: max-content;
