@@ -59,17 +59,24 @@ body {
 
 .eyebrow { margin: 0 0 22px; color: var(--muted); }
 
-.title-row {
+.intro .title-row {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr) clamp(64px, 16vw, 88px);
+  grid-template-areas: "heading avatar";
   align-items: center;
-  gap: clamp(12px, 4vw, 24px);
+  column-gap: clamp(12px, 4vw, 24px);
   width: 100%;
 }
 
-.title-row h1 {
+.intro .title-row h1 {
+  grid-area: heading;
   min-width: 0;
   white-space: nowrap;
+}
+
+.intro .title-row .channel-avatar {
+  grid-area: avatar;
+  justify-self: end;
 }
 
 h1 {
