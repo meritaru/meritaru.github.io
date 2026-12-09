@@ -83,7 +83,7 @@ body {
 }
 
 .intro .title-row h1 {
-  font-family: "GenEi POPle Black", system-ui, sans-serif;
+  font-family: "Meritaru Title Subset", system-ui, sans-serif;
   font-size: var(--title-font-size);
   font-weight: 900;
   white-space: nowrap;
